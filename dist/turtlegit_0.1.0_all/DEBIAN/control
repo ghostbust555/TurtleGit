@@ -1,0 +1,11 @@
+Package: turtlegit
+Version: 0.1.0
+Section: vcs
+Priority: optional
+Architecture: all
+Depends: python3, python3-nautilus, gir1.2-gtk-4.0, git, meld
+Maintainer: TurtleGit <turtlegit@example.com>
+Description: Git integration for Nautilus file manager
+ TurtleGit adds a context menu to Nautilus with common Git operations
+ including fetch, pull, push, commit, and branch switching.
+ Similar to TortoiseGit on Windows.

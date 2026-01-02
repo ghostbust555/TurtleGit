@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+echo ""
+echo "TurtleGit installed successfully!"
+echo "Restart Nautilus to activate: nautilus -q"
+echo ""
